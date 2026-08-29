@@ -1,2 +1,15 @@
 # Ignore the /safe directory
 /safe/
+
+# Dependencies
+node_modules/
+
+# Build output (Vite)
+dist/
+
+# OS
+.DS_Store
+
+# Editor / cache artifacts
+.vscode/
+.eslintcache

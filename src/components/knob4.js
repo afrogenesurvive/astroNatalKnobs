@@ -530,7 +530,7 @@ class Knob4 extends Component {
         rad = 15;
       }
 
-      for (const elem of this.state.[args.ring+'CoordArray']) {
+      for (const elem of this.state[args.ring + 'CoordArray']) {
         let coordsCheck = {
           x: '',
           y: '',
@@ -543,7 +543,7 @@ class Knob4 extends Component {
 
         if (this.circlePointCheck(x, y, coordsCheck.x, coordsCheck.y, rad) === true) {
           let index;
-          let rotPos = this.["rot"+args.ringNo+'']/30;
+          let rotPos = this["rot"+args.ringNo+'']/30;
           let steps;
           let stepDir;
           if (elem.position >= 6) {
@@ -564,9 +564,9 @@ class Knob4 extends Component {
               index = index - 12;
             }
           }
-          args.target = this.state.[args.ring+'Array'][index].value;
-          args.desc = this.state.[args.ring+'Array'][index].desc;
-          args.img = this.state.[args.ring+'Array'][index].img;
+          args.target = this.state[args.ring + 'Array'][index].value;
+          args.desc = this.state[args.ring + 'Array'][index].desc;
+          args.img = this.state[args.ring + 'Array'][index].img;
 
           this.setState({
             clickInfoState: true,
@@ -588,7 +588,7 @@ class Knob4 extends Component {
         rad = 10;
       }
 
-      for (const elem of this.state.[args.ring+'CoordArray']) {
+      for (const elem of this.state[args.ring + 'CoordArray']) {
         let coordsCheck = {
           x: '',
           y: '',
@@ -601,7 +601,7 @@ class Knob4 extends Component {
 
         if (this.circlePointCheck(x, y, coordsCheck.x, coordsCheck.y, rad) === true) {
           let index;
-          let rotPos = this.["rot"+args.ringNo+'']/30;
+          let rotPos = this["rot"+args.ringNo+'']/30;
           let steps;
           let stepDir;
           if (elem.position >= 6) {
@@ -622,9 +622,9 @@ class Knob4 extends Component {
               index = index - 12;
             }
           }
-          args.target = this.state.[args.ring+'Array'][index].value;
-          args.desc = this.state.[args.ring+'Array'][index].desc;
-          args.img = this.state.[args.ring+'Array'][index].img;
+          args.target = this.state[args.ring + 'Array'][index].value;
+          args.desc = this.state[args.ring + 'Array'][index].desc;
+          args.img = this.state[args.ring + 'Array'][index].img;
 
           this.setState({
             clickInfoState: true,
@@ -646,7 +646,7 @@ class Knob4 extends Component {
         rad = 7;
       }
 
-      for (const elem of this.state.[args.ring+'CoordArray']) {
+      for (const elem of this.state[args.ring + 'CoordArray']) {
 
         let coordsCheck = {
           x: '',
@@ -660,7 +660,7 @@ class Knob4 extends Component {
 
         if (this.circlePointCheck(x, y, coordsCheck.x, coordsCheck.y, rad) === true) {
           let index;
-          let rotPos = this.["rot"+args.ringNo+'']/30;
+          let rotPos = this["rot"+args.ringNo+'']/30;
           let steps;
           let stepDir;
           if (elem.position >= 6) {
@@ -681,9 +681,9 @@ class Knob4 extends Component {
               index = index - 12;
             }
           }
-          args.target = this.state.[args.ring+'Array'][index].value;
-          args.desc = this.state.[args.ring+'Array'][index].desc;
-          args.img = this.state.[args.ring+'Array'][index].img;
+          args.target = this.state[args.ring + 'Array'][index].value;
+          args.desc = this.state[args.ring + 'Array'][index].desc;
+          args.img = this.state[args.ring + 'Array'][index].img;
 
           this.setState({
             clickInfoState: true,
@@ -963,7 +963,7 @@ class Knob4 extends Component {
     const rings = [1,2,3];
     for (const elem of rings) {
 
-      let inc = this.['rot'+ elem]/30;
+      let inc = this['rot'+ elem]/30;
       // console.log(elem,inc);
 
       switch(elem) {
@@ -1048,7 +1048,7 @@ class Knob4 extends Component {
     for (const elem of toInterpret) {
       if (elem.type === 'planet') {
 
-        let preDictionary = this.state.[elem.type+'InterpArray'];
+        let preDictionary = this.state[elem.type + 'InterpArray'];
         for (const item of preDictionary) {
           if (item.planet === elem.value) {
             let dictionary = item.words;
@@ -1068,7 +1068,7 @@ class Knob4 extends Component {
       }
       if (elem.type === 'sign') {
 
-        let preDictionary = this.state.[elem.type+'InterpArray'];
+        let preDictionary = this.state[elem.type + 'InterpArray'];
 
         for (const item of preDictionary) {
           if (item.sign === elem.value) {
@@ -1089,7 +1089,7 @@ class Knob4 extends Component {
       }
       if (elem.type === 'house') {
 
-        let preDictionary = this.state.[elem.type+'InterpArray'];
+        let preDictionary = this.state[elem.type + 'InterpArray'];
 
         for (const item of preDictionary) {
           if (item.house === elem.value) {
@@ -1148,13 +1148,13 @@ class Knob4 extends Component {
     // console.log('draw',this.state.selectedRing,'draw',degrees);
     // console.log('drawing rotated',degrees,this.state.selectedRing)
 
-    const canvas = this.['canvasRef'+this.state.selectedRing+''].current;
+    const canvas = this['canvasRef'+this.state.selectedRing+''].current;
     const context = canvas.getContext('2d');
     let image;
-    image = this.refs.['image'+this.state.selectedRing];
+    image = this.refs['image' + this.state.selectedRing];
 
     if (this.mobile === true) {
-      image = this.refs.['imageMobile'+this.state.selectedRing];
+      image = this.refs['imageMobile' + this.state.selectedRing];
     }
 
     context.clearRect(0,0,canvas.width,canvas.height);
@@ -1191,24 +1191,24 @@ class Knob4 extends Component {
 
   toggleDraw = (toToggle,action) => {
 
-  const canvas = this.['canvasRef'+toToggle+''].current;
+  const canvas = this['canvasRef'+toToggle+''].current;
   const context = canvas.getContext('2d');
 
   if (action == 'remove') {
     let img;
     if (this.mobile === true ) {
-      img = this.refs.['imageTogggledMobile'+toToggle+''];
+      img = this.refs['imageTogggledMobile' + toToggle + ''];
     } else {
-      img = this.refs.['imageTogggled'+toToggle+''];
+      img = this.refs['imageTogggled' + toToggle + ''];
     }
     context.drawImage(img,canvas.width/2-img.width/2,canvas.height/2-img.width/2);
   }
   if (action == 'add') {
     let img;
     if (this.mobile === true ) {
-      img = this.refs.['imageMobile'+toToggle+''];
+      img = this.refs['imageMobile' + toToggle + ''];
     } else {
-      img = this.refs.['image'+toToggle+''];
+      img = this.refs['image' + toToggle + ''];
     }
     context.drawImage(img,canvas.width/2-img.width/2,canvas.height/2-img.width/2);
   }

@@ -3,8 +3,8 @@
   # publish="/build"
 
   [build]
-  command = "CI= npm run-script build"
-  publish="/build"
+  command = "npm run build"
+  publish = "dist"
   base = "/"
 
   [[redirects]]
